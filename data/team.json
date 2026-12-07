@@ -6,8 +6,8 @@
   "record": "10-2-0"
  },
  "matchup": {
-  "me": 60.3,
-  "opp": 82.3,
+  "me": 58.3,
+  "opp": 108.6,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Dillon's Daring Team"
  },
@@ -88,7 +88,7 @@
    "team": "ARI",
    "pos": "D/ST",
    "espnId": -16022,
-   "pts": 10.0,
+   "pts": 8.0,
    "proj": 6.36,
    "injury": "ACTIVE"
   },
@@ -118,7 +118,7 @@
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
-   "pts": 13.7,
+   "pts": 22.4,
    "proj": 13.72,
    "injury": "ACTIVE"
   },
@@ -128,7 +128,7 @@
    "team": "CAR",
    "pos": "RB",
    "espnId": 4678008,
-   "pts": 0.0,
+   "pts": 2.8,
    "proj": 3.66,
    "injury": "ACTIVE"
   },
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-06T21:14:53+00:00"
+ "updated": "2026-12-07T02:34:00+00:00"
 }

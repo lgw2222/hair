@@ -20,7 +20,7 @@
    "espnId": 3915511,
    "pts": 10.0,
    "proj": 17.98,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "RB",
@@ -70,7 +70,7 @@
    "espnId": 16737,
    "pts": 9.4,
    "proj": 14.42,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "FLEX",
@@ -84,12 +84,12 @@
   },
   {
    "slot": "D/ST",
-   "name": "Cardinals",
-   "team": "ARI",
+   "name": "Browns",
+   "team": "CLE",
    "pos": "D/ST",
-   "espnId": -16022,
-   "pts": 6.0,
-   "proj": 0.0,
+   "espnId": -16005,
+   "pts": 11.0,
+   "proj": 7.14,
    "injury": "ACTIVE"
   },
   {
@@ -110,7 +110,7 @@
    "espnId": 4595348,
    "pts": 4.7,
    "proj": 13.8,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -164,12 +164,12 @@
   },
   {
    "slot": "Bench",
-   "name": "Drew Stevens",
-   "team": "WSH",
-   "pos": "K",
-   "espnId": 5081335,
-   "pts": 10.0,
-   "proj": 9.8,
+   "name": "Harrison Wallace III",
+   "team": "ARI",
+   "pos": "WR",
+   "espnId": 4699354,
+   "pts": 21.4,
+   "proj": 0.0,
    "injury": "ACTIVE"
   },
   {
@@ -193,5 +193,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-09T07:49:33+00:00"
+ "updated": "2026-12-09T22:46:13+00:00"
 }

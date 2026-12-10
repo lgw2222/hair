@@ -114,6 +114,16 @@
   },
   {
    "slot": "Bench",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
+   "pos": "RB",
+   "espnId": 4882093,
+   "pts": 0.0,
+   "proj": 13.41,
+   "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "Bench",
    "name": "Jonathon Brooks",
    "team": "CAR",
    "pos": "RB",
@@ -154,16 +164,6 @@
   },
   {
    "slot": "Bench",
-   "name": "Josh Cameron",
-   "team": "JAX",
-   "pos": "WR",
-   "espnId": 4879194,
-   "pts": 3.5,
-   "proj": 5.39,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
    "name": "Harrison Wallace III",
    "team": "ARI",
    "pos": "WR",
@@ -171,16 +171,6 @@
    "pts": 21.4,
    "proj": 0.0,
    "injury": "ACTIVE"
-  },
-  {
-   "slot": "IR",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4882093,
-   "pts": 0.0,
-   "proj": 13.41,
-   "injury": "QUESTIONABLE"
   },
   {
    "slot": "IR",
@@ -193,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-09T22:46:13+00:00"
+ "updated": "2026-12-10T10:50:09+00:00"
 }

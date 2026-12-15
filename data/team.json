@@ -1,15 +1,15 @@
 {
  "season": 2026,
- "week": 14,
+ "week": 15,
  "team": {
   "name": "Knee-ver Over the Hill",
-  "record": "10-3-0"
+  "record": "11-3-0"
  },
  "matchup": {
-  "me": 148.5,
-  "opp": 81.9,
+  "me": 0,
+  "opp": 0,
   "meName": "Knee-ver Over the Hill",
-  "oppName": "Thor: God of IR"
+  "oppName": "Free the  Tight Ends (PA KING)"
  },
  "roster": [
   {
@@ -19,28 +19,28 @@
    "pos": "QB",
    "espnId": 3915511,
    "pts": 14.0,
-   "proj": 17.98,
+   "proj": 21.67,
    "injury": "ACTIVE"
   },
   {
    "slot": "RB",
-   "name": "Omarion Hampton",
-   "team": "LAC",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
    "pos": "RB",
-   "espnId": 4685382,
-   "pts": 12.9,
-   "proj": 15.9,
+   "espnId": 4882093,
+   "pts": 13.9,
+   "proj": 15.15,
    "injury": "ACTIVE"
   },
   {
    "slot": "RB",
-   "name": "Sione Vaki",
-   "team": "DET",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
    "pos": "RB",
-   "espnId": 4912274,
-   "pts": 6.4,
-   "proj": 16.78,
-   "injury": "QUESTIONABLE"
+   "espnId": 4426385,
+   "pts": 16.9,
+   "proj": 19.76,
+   "injury": "ACTIVE"
   },
   {
    "slot": "WR",
@@ -49,17 +49,27 @@
    "pos": "WR",
    "espnId": 4430878,
    "pts": 42.1,
-   "proj": 19.81,
+   "proj": 21.04,
    "injury": "ACTIVE"
   },
   {
    "slot": "WR",
+   "name": "Mike Evans",
+   "team": "SF",
+   "pos": "WR",
+   "espnId": 16737,
+   "pts": 2.8,
+   "proj": 14.39,
+   "injury": "QUESTIONABLE"
+  },
+  {
+   "slot": "FLEX",
    "name": "Tetairoa McMillan",
    "team": "CAR",
    "pos": "WR",
    "espnId": 4685472,
    "pts": 18.1,
-   "proj": 14.89,
+   "proj": 14.65,
    "injury": "ACTIVE"
   },
   {
@@ -69,17 +79,7 @@
    "pos": "RB",
    "espnId": 4429096,
    "pts": 12.1,
-   "proj": 17.2,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "FLEX",
-   "name": "Zach Charbonnet",
-   "team": "SEA",
-   "pos": "RB",
-   "espnId": 4426385,
-   "pts": 16.9,
-   "proj": 17.48,
+   "proj": 19.46,
    "injury": "ACTIVE"
   },
   {
@@ -89,7 +89,7 @@
    "pos": "D/ST",
    "espnId": -16005,
    "pts": 8.0,
-   "proj": 7.14,
+   "proj": 7.5,
    "injury": "ACTIVE"
   },
   {
@@ -99,7 +99,17 @@
    "pos": "K",
    "espnId": 3124679,
    "pts": 18.0,
-   "proj": 10.7,
+   "proj": 13.2,
+   "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "pos": "RB",
+   "espnId": 4685382,
+   "pts": 12.9,
+   "proj": 11.0,
    "injury": "ACTIVE"
   },
   {
@@ -109,28 +119,8 @@
    "pos": "WR",
    "espnId": 4595348,
    "pts": 13.6,
-   "proj": 13.81,
+   "proj": 13.72,
    "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "espnId": 4882093,
-   "pts": 0.5,
-   "proj": 12.32,
-   "injury": "ACTIVE"
-  },
-  {
-   "slot": "Bench",
-   "name": "Mike Evans",
-   "team": "SF",
-   "pos": "WR",
-   "espnId": 16737,
-   "pts": 2.8,
-   "proj": 14.42,
-   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -139,7 +129,7 @@
    "pos": "WR",
    "espnId": 4597500,
    "pts": 7.1,
-   "proj": 9.78,
+   "proj": 10.06,
    "injury": "ACTIVE"
   },
   {
@@ -150,7 +140,7 @@
    "espnId": 4362619,
    "pts": 0.0,
    "proj": 0.0,
-   "injury": "OUT"
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -158,9 +148,19 @@
    "team": "ARI",
    "pos": "WR",
    "espnId": 4699354,
-   "pts": 21.4,
-   "proj": 0.0,
+   "pts": 0.0,
+   "proj": 9.31,
    "injury": "ACTIVE"
+  },
+  {
+   "slot": "Bench",
+   "name": "Sione Vaki",
+   "team": "DET",
+   "pos": "RB",
+   "espnId": 4912274,
+   "pts": 6.4,
+   "proj": 2.47,
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -169,7 +169,7 @@
    "pos": "RB",
    "espnId": 4682745,
    "pts": 14.7,
-   "proj": 11.86,
+   "proj": 4.19,
    "injury": "ACTIVE"
   },
   {
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-15T01:22:37+00:00"
+ "updated": "2026-12-15T20:26:30+00:00"
 }

@@ -118,9 +118,9 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4882093,
-   "pts": 0.0,
+   "pts": 0.5,
    "proj": 12.32,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "Bench",
@@ -130,7 +130,7 @@
    "espnId": 16737,
    "pts": 2.8,
    "proj": 14.42,
-   "injury": "ACTIVE"
+   "injury": "QUESTIONABLE"
   },
   {
    "slot": "Bench",
@@ -148,9 +148,9 @@
    "team": "JAX",
    "pos": "RB",
    "espnId": 4362619,
-   "pts": 3.2,
+   "pts": 0.0,
    "proj": 0.0,
-   "injury": "ACTIVE"
+   "injury": "OUT"
   },
   {
    "slot": "Bench",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-14T06:05:31+00:00"
+ "updated": "2026-12-15T01:22:37+00:00"
 }

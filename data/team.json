@@ -20,7 +20,7 @@
    "espnId": 3915511,
    "pts": 14.0,
    "proj": 21.67,
-   "injury": "QUESTIONABLE"
+   "injury": "ACTIVE"
   },
   {
    "slot": "RB",
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2026-12-18T13:47:35+00:00"
+ "updated": "2026-12-18T18:26:16+00:00"
 }

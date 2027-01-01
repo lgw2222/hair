@@ -6,8 +6,8 @@
   "record": "11-3-0"
  },
  "matchup": {
-  "me": 18.2,
-  "opp": 23.9,
+  "me": 32.2,
+  "opp": 48.5,
   "meName": "Knee-ver Over the Hill",
   "oppName": "Dillon's Daring Team"
  },
@@ -18,7 +18,7 @@
    "team": "CIN",
    "pos": "QB",
    "espnId": 3915511,
-   "pts": 18.2,
+   "pts": 32.2,
    "proj": 19.83,
    "injury": "ACTIVE"
   },
@@ -183,5 +183,5 @@
    "injury": "INJURY_RESERVE"
   }
  ],
- "updated": "2027-01-01T03:54:16+00:00"
+ "updated": "2027-01-01T11:55:28+00:00"
 }
